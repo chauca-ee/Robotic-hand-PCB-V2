@@ -85,6 +85,3 @@ Channels are assumed to be thumb, index, middle, ring, pinky on PCA9685 channels
 - [ ] Order a prototype board and test
 - [ ] Add photos of the assembled hand
 
-## Author
-
-Jeff (jeffs_mods), EET student at NYC College of Technology.
